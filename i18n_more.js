@@ -20,12 +20,12 @@
     'r5.t': 'İnşaat mühendisi', 'r5.p': 'Beton, donatı, çelik bağlantı ve metraj hesapları.',
     'dev.kicker': '05 — Her cihazda', 'price.kicker': '06 — Fiyat', 'dl.kicker': '07 — İndir', 'faq.kicker': '08 — Sorular',
     'pro.badge': 'Tam erişim', 'cmp.f': 'Özellik',
-    'cmp.1': 'Temel saha hesapları (14)', 'cmp.2': 'Tüm hesaplayıcılar ve 2B / 3B açınımlar (144)', 'cmp.3': 'Parça kataloğu ölçü tabloları',
+    'cmp.1': 'Temel saha hesapları (14)', 'cmp.2': 'Tüm hesaplayıcılar ve 2B / 3B açınımlar (144)', 'cmp.3': 'Parça kataloğu ve ölçü tabloları',
     'cmp.4': 'Katalogda 3B inceleme', 'cmp.5': 'Boru izometrisi 2B / 3B', 'cmp.6': 'QA/QC bilgi kütüphanesi',
     'cmp.7': 'PDF / DXF / Excel çıktı', 'cmp.8': 'Yeni saha kaydı ve rapor stüdyosu', 'cmp.9': 'Windows / Mac’te aynı hesapla',
     'faq.lead': 'Aradığınızı bulamadıysanız bize yazın.',
     'q6': 'Hangi dilleri destekliyor?', 'a6': 'Türkçe, İngilizce, Rusça, Fransızca, Almanca ve Hintçe. Bilgi kütüphanesindeki tablolarda ilk sütun uygulama dilidir; diğer iki dili siz seçersiniz.',
-    'cta.title': 'Sahaya <em>hazır</em> mısın?', 'cta.text': 'Ücretsiz indirin, PRO’yu 7 gün deneyin.',
+    'cta.title': 'Sahaya <em>hazır</em> mısın?', 'cta.text': 'Ücretsiz indirin, PRO’yu 3 gün deneyin.',
     'foot.tag': 'Ölç. Kontrol et. Raporla.', 'foot.product': 'Ürün', 'foot.legal': 'Yasal',
   });
   add('en', {
@@ -47,12 +47,12 @@
     'r5.t': 'Civil engineer', 'r5.p': 'Concrete, rebar, steel connections and quantities.',
     'dev.kicker': '05 — On every device', 'price.kicker': '06 — Pricing', 'dl.kicker': '07 — Download', 'faq.kicker': '08 — Questions',
     'pro.badge': 'Full access', 'cmp.f': 'Feature',
-    'cmp.1': 'Basic field calculations (14)', 'cmp.2': 'All calculators and 2D / 3D layouts (144)', 'cmp.3': 'Parts catalogue tables',
+    'cmp.1': 'Basic field calculations (14)', 'cmp.2': 'All calculators and 2D / 3D layouts (144)', 'cmp.3': 'Parts catalogue and dimension tables',
     'cmp.4': '3D view in the catalogue', 'cmp.5': 'Pipe isometric 2D / 3D', 'cmp.6': 'QA/QC reference library',
     'cmp.7': 'PDF / DXF / Excel output', 'cmp.8': 'New field records and report studio', 'cmp.9': 'Same account on Windows / Mac',
     'faq.lead': 'Can’t find your answer? Write to us.',
     'q6': 'Which languages are supported?', 'a6': 'Turkish, English, Russian, French, German and Hindi. In the library tables the first column is the app language; you choose the other two.',
-    'cta.title': 'Ready for <em>site</em>?', 'cta.text': 'Download free and try PRO for 7 days.',
+    'cta.title': 'Ready for <em>site</em>?', 'cta.text': 'Download free and try PRO for 3 days.',
     'foot.tag': 'Measure. Check. Report.', 'foot.product': 'Product', 'foot.legal': 'Legal',
   });
   add('ru', {
@@ -74,12 +74,12 @@
     'r5.t': 'Инженер-строитель', 'r5.p': 'Бетон, арматура, стальные узлы и объёмы работ.',
     'dev.kicker': '05 — На любом устройстве', 'price.kicker': '06 — Цена', 'dl.kicker': '07 — Скачать', 'faq.kicker': '08 — Вопросы',
     'pro.badge': 'Полный доступ', 'cmp.f': 'Функция',
-    'cmp.1': 'Базовые полевые расчёты (14)', 'cmp.2': 'Все калькуляторы и 2D / 3D развёртки (144)', 'cmp.3': 'Таблицы каталога деталей',
+    'cmp.1': 'Базовые полевые расчёты (14)', 'cmp.2': 'Все калькуляторы и 2D / 3D развёртки (144)', 'cmp.3': 'Каталог деталей и таблицы размеров',
     'cmp.4': '3D-просмотр в каталоге', 'cmp.5': 'Изометрия 2D / 3D', 'cmp.6': 'Справочная библиотека QA/QC',
     'cmp.7': 'Вывод PDF / DXF / Excel', 'cmp.8': 'Новые полевые записи и студия отчётов', 'cmp.9': 'Тот же аккаунт на Windows / Mac',
     'faq.lead': 'Не нашли ответа? Напишите нам.',
     'q6': 'Какие языки поддерживаются?', 'a6': 'Турецкий, английский, русский, французский, немецкий и хинди. В таблицах библиотеки первый столбец — язык приложения, два других вы выбираете сами.',
-    'cta.title': 'Готовы к <em>площадке</em>?', 'cta.text': 'Скачайте бесплатно и попробуйте PRO 7 дней.',
+    'cta.title': 'Готовы к <em>площадке</em>?', 'cta.text': 'Скачайте бесплатно и попробуйте PRO 3 дня.',
     'foot.tag': 'Измеряй. Проверяй. Отчитывайся.', 'foot.product': 'Продукт', 'foot.legal': 'Правовая информация',
   });
   add('fr', {
@@ -101,12 +101,12 @@
     'r5.t': 'Ingénieur génie civil', 'r5.p': 'Béton, armatures, assemblages acier et métrés.',
     'dev.kicker': '05 — Sur tous les appareils', 'price.kicker': '06 — Tarif', 'dl.kicker': '07 — Télécharger', 'faq.kicker': '08 — Questions',
     'pro.badge': 'Accès complet', 'cmp.f': 'Fonction',
-    'cmp.1': 'Calculs de base (14)', 'cmp.2': 'Tous les calculateurs et développés 2D / 3D (144)', 'cmp.3': 'Tableaux du catalogue',
+    'cmp.1': 'Calculs de base (14)', 'cmp.2': 'Tous les calculateurs et développés 2D / 3D (144)', 'cmp.3': 'Catalogue de pièces et tableaux de cotes',
     'cmp.4': 'Vue 3D dans le catalogue', 'cmp.5': 'Isométrique 2D / 3D', 'cmp.6': 'Bibliothèque QA/QC',
     'cmp.7': 'Export PDF / DXF / Excel', 'cmp.8': 'Nouveaux enregistrements et studio de rapports', 'cmp.9': 'Même compte sur Windows / Mac',
     'faq.lead': 'Vous ne trouvez pas la réponse ? Écrivez-nous.',
     'q6': 'Quelles langues sont prises en charge ?', 'a6': 'Turc, anglais, russe, français, allemand et hindi. Dans les tableaux de la bibliothèque, la première colonne est la langue de l’app ; vous choisissez les deux autres.',
-    'cta.title': 'Prêt pour le <em>chantier</em> ?', 'cta.text': 'Téléchargez gratuitement et essayez PRO 7 jours.',
+    'cta.title': 'Prêt pour le <em>chantier</em> ?', 'cta.text': 'Téléchargez gratuitement et essayez PRO 3 jours.',
     'foot.tag': 'Mesurer. Contrôler. Rapporter.', 'foot.product': 'Produit', 'foot.legal': 'Mentions légales',
   });
   add('de', {
@@ -128,12 +128,12 @@
     'r5.t': 'Bauingenieur', 'r5.p': 'Beton, Bewehrung, Stahlanschlüsse und Massen.',
     'dev.kicker': '05 — Auf jedem Gerät', 'price.kicker': '06 — Preis', 'dl.kicker': '07 — Download', 'faq.kicker': '08 — Fragen',
     'pro.badge': 'Voller Zugriff', 'cmp.f': 'Funktion',
-    'cmp.1': 'Grundlegende Baustellenrechnungen (14)', 'cmp.2': 'Alle Rechner und 2D-/3D-Abwicklungen (144)', 'cmp.3': 'Maßtabellen des Teilekatalogs',
+    'cmp.1': 'Grundlegende Baustellenrechnungen (14)', 'cmp.2': 'Alle Rechner und 2D-/3D-Abwicklungen (144)', 'cmp.3': 'Teilekatalog und Maßtabellen',
     'cmp.4': '3D-Ansicht im Katalog', 'cmp.5': 'Rohrisometrie 2D / 3D', 'cmp.6': 'QA/QC-Bibliothek',
     'cmp.7': 'PDF-/DXF-/Excel-Ausgabe', 'cmp.8': 'Neue Aufzeichnungen und Berichtsstudio', 'cmp.9': 'Gleiches Konto unter Windows / Mac',
     'faq.lead': 'Keine Antwort gefunden? Schreiben Sie uns.',
     'q6': 'Welche Sprachen werden unterstützt?', 'a6': 'Türkisch, Englisch, Russisch, Französisch, Deutsch und Hindi. In den Bibliothekstabellen ist die erste Spalte die App-Sprache; die beiden anderen wählen Sie.',
-    'cta.title': 'Bereit für die <em>Baustelle</em>?', 'cta.text': 'Kostenlos laden und PRO 7 Tage testen.',
+    'cta.title': 'Bereit für die <em>Baustelle</em>?', 'cta.text': 'Kostenlos laden und PRO 3 Tage testen.',
     'foot.tag': 'Messen. Prüfen. Berichten.', 'foot.product': 'Produkt', 'foot.legal': 'Rechtliches',
   });
   add('hi', {
@@ -155,12 +155,12 @@
     'r5.t': 'सिविल इंजीनियर', 'r5.p': 'कंक्रीट, सरिया, स्टील कनेक्शन और मात्राएँ।',
     'dev.kicker': '05 — हर डिवाइस पर', 'price.kicker': '06 — मूल्य', 'dl.kicker': '07 — डाउनलोड', 'faq.kicker': '08 — प्रश्न',
     'pro.badge': 'पूर्ण पहुँच', 'cmp.f': 'सुविधा',
-    'cmp.1': 'मूल फ़ील्ड गणनाएँ (14)', 'cmp.2': 'सभी कैलकुलेटर और 2D / 3D लेआउट (144)', 'cmp.3': 'पुर्ज़ा कैटलॉग तालिकाएँ',
+    'cmp.1': 'मूल फ़ील्ड गणनाएँ (14)', 'cmp.2': 'सभी कैलकुलेटर और 2D / 3D लेआउट (144)', 'cmp.3': 'पुर्ज़ा कैटलॉग और माप तालिकाएँ',
     'cmp.4': 'कैटलॉग में 3D दृश्य', 'cmp.5': 'पाइप आइसोमेट्रिक 2D / 3D', 'cmp.6': 'QA/QC संदर्भ पुस्तकालय',
     'cmp.7': 'PDF / DXF / Excel आउटपुट', 'cmp.8': 'नए फ़ील्ड रिकॉर्ड और रिपोर्ट स्टूडियो', 'cmp.9': 'Windows / Mac पर वही खाता',
     'faq.lead': 'उत्तर नहीं मिला? हमें लिखें।',
     'q6': 'कौन-सी भाषाएँ समर्थित हैं?', 'a6': 'तुर्की, अंग्रेज़ी, रूसी, फ़्रेंच, जर्मन और हिंदी। पुस्तकालय तालिकाओं में पहला कॉलम ऐप की भाषा है; अन्य दो आप चुनते हैं।',
-    'cta.title': '<em>साइट</em> के लिए तैयार?', 'cta.text': 'निःशुल्क डाउनलोड करें और 7 दिन PRO आज़माएँ।',
+    'cta.title': '<em>साइट</em> के लिए तैयार?', 'cta.text': 'निःशुल्क डाउनलोड करें और 3 दिन PRO आज़माएँ।',
     'foot.tag': 'मापें। जाँचें। रिपोर्ट करें।', 'foot.product': 'उत्पाद', 'foot.legal': 'कानूनी',
   });
 })(window.I18N);
