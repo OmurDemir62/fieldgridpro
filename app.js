@@ -21,7 +21,7 @@
 
   function downloads() {
     const card = (url, icon, title, text) => url
-      ? `<a class="dl reveal in" href="${url}">${icon}<h4>${title}</h4><p>${text}</p><span class="go">${t(lang, 'dl.go')}</span></a>`
+      ? `<a class="dl reveal in" href="${url}"${/^https?:/.test(url) ? ' target="_blank" rel="noopener"' : ''}>${icon}<h4>${title}</h4><p>${text}</p><span class="go">${t(lang, 'dl.go')}</span></a>`
       : `<div class="dl soon reveal in">${icon}<h4>${title}</h4><p>${text}</p><span class="go">${t(lang, 'soon')}</span></div>`;
     return card(cfg.windows, windows, 'Windows', t(lang, 'dl.win')) +
       card(cfg.mac, apple('#f4f1ec'), 'macOS', t(lang, 'dl.mac')) +
